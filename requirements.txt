@@ -1,0 +1,12 @@
+playwright
+lxml
+pydantic
+pydantic-settings
+sqlalchemy
+tenacity
+pandas
+openpyxl
+python-dotenv
+typer
+flask
+structlog
