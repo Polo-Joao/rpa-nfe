@@ -15,8 +15,12 @@ Automatizar o download, a validação e o registro de notas fiscais recebidas no
 - Principais erros humanos: digitação, nota duplicada, esquecimento
 
 ## 3. Processo automatizado (TO-BE)
+<<<<<<< HEAD
+Dispatcher → Fila → Performer → Reporter (descrever cada etapa)
+=======
 Dispatcher → Fila → Performer → Reporter 
 (Descreva o processo de maneira simples como funciona cada etapa) 
+>>>>>>> feature/documentacao
 
 ## 4. Entradas e saídas
 | Entrada | Saída |
